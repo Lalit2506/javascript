@@ -1,2 +1,2 @@
 # javascript
-A code repo for Javascript sode in 100 day challange
+A code repo for Javascript code in 100 day challange
